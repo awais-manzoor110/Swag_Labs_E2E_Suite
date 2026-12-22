@@ -7,7 +7,7 @@ class Homepage:
         self.driver = driver
 
     items = (By.XPATH, "//div[@class='inventory_item']/div/div/a")
-    cart_button = (By.XPATH, "//div//button[@class= 'btn btn_primary btn_small btn_inventory']")
+    cart_button = (By.CSS_SELECTOR, "button.btn_primary.btn_inventory")
     cart = (By.XPATH, "//a[@class='shopping_cart_link']")
 
     def item(self):

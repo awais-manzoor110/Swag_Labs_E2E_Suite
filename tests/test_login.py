@@ -30,7 +30,7 @@ class TestLogin_user(BaseClass):
         assert "Total: $32.39" in price_check
         check_out.finish().click()
         success = check_out.success_msg().text
-        assert "THANK YOU FOR YOUR ORDER" in success
+        assert "Thank you for your order!" in success
 
     # user data
     @pytest.fixture(params=UserData.user_detail)

@@ -15,7 +15,7 @@ utilities/      base class that applies the browser fixture
 
 ## Setup
 
-You need Python 3 and Chrome, Firefox or Edge.
+You need Python 3.10 or later and Chrome, Firefox or Edge.
 
 ```sh
 git clone https://github.com/awais-manzoor110/Swag_Labs_E2E_Suite.git
