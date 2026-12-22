@@ -1,4 +1,3 @@
-from time import sleep
 import pytest
 from pageObjects.login import Login
 from testdata.userdata import UserData
@@ -32,7 +31,6 @@ class TestLogin_user(BaseClass):
         check_out.finish().click()
         success = check_out.success_msg().text
         assert "THANK YOU FOR YOUR ORDER" in success
-        sleep(4)
 
     # user data
     @pytest.fixture(params=UserData.user_detail)
